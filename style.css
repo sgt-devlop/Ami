@@ -1,0 +1,178 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+/* Enable Full-Page Scroll Snapping */
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Page Section Settings */
+.page {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    scroll-snap-align: start;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Text Colors */
+.text-white { color: #ffffff; }
+.text-red { color: #cc1111; font-weight: bold;}
+
+/* Helper indicators */
+.arrow, .pointing-hand {
+    font-size: 24px;
+    margin: 5px 0;
+    display: inline-block;
+}
+
+.scroll-down {
+    text-align: center;
+    color: #cc1111;
+    font-weight: bold;
+}
+
+/* --- SECTION 1 --- */
+.section-one {
+    background: linear-gradient(to bottom, #ffffff 40%, #e60000 40%, #e60000 65%, #ffffff 65%);
+}
+
+.welcome-box {
+    background-color: #ffe6e6;
+    color: #e60000;
+    font-size: 3rem;
+    font-weight: bold;
+    padding: 15px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-top: 20px;
+}
+
+.section-one .main-text {
+    font-size: 2rem;
+    z-index: 2;
+}
+
+/* --- SECTION 2 --- */
+.section-two {
+    background-color: #ffffff;
+    justify-content: space-around;
+}
+
+.top-arrows {
+    font-size: 24px;
+    letter-spacing: 5px;
+}
+
+/* Polaroid Photo Style */
+.photo-frame {
+    background: #ffffff;
+    padding: 15px 15px 30px 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid #eee;
+    max-width: 320px;
+    width: 90%;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.photo-frame:hover {
+    transform: scale(1.02);
+}
+
+.clickable-image {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    background-color: #f0f0f0; /* placeholder bg */
+}
+
+.photo-date {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    color: #888;
+    font-family: sans-serif;
+}
+
+.instruction-text {
+    text-align: center;
+    color: #cc1111;
+}
+
+/* --- SECTION 3 --- */
+.section-three {
+    background: linear-gradient(135deg, #ffffff 30%, #e60000 30%, #e60000 80%, #ffffff 80%);
+    justify-content: space-between;
+}
+
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    z-index: 2;
+}
+
+.contact-section h2 {
+    font-size: 1.8rem;
+}
+
+/* Horizontal Instagram Button Box */
+.instagram-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin: 20px 0;
+    font-weight: bold;
+    font-family: sans-serif;
+    transition: background 0.3s ease;
+    width: 85%;
+    max-width: 340px;
+}
+
+.instagram-box:hover {
+    background: #f4f4f4;
+}
+
+.instagram-box i {
+    font-size: 28px;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.click-to-contact {
+    text-align: center;
+}
+
+.footer-text {
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.4;
+}
